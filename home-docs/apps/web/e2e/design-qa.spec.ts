@@ -282,6 +282,8 @@ test('panel header items never overlap at compact widths', async ({
 });
 
 test('model labels and callouts never overlap', async ({ page, isMobile }) => {
+  // Loads 21 model views on desktop; about 27 s alone, so it needs more than the default 30 s.
+  test.slow();
   const sizes = isMobile
     ? [null]
     : [
