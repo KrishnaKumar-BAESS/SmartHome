@@ -14,7 +14,7 @@
     "start": "node --env-file-if-exists=.env.local build/server/index.js"
   },
   "dependencies": {
-    "@fontsource/ibm-plex-mono": "5.3.0",
+    "@fontsource/ibm-plex-mono": "5.3.2",
     "@fontsource/inter": "5.3.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
